@@ -1,0 +1,44 @@
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*",
+  "ConnectionStrings": {
+    "stringConnection": "Host=srv-captain--suntravels-db;Port=5432;Database=suntravel_dev;Username=postgres;Password=0effc1c1a559b74c"
+  },
+    "Auth": {
+    "AdminUsername": "SuntravelAdmin",
+    "AdminPassword": "SuntravelAdmin123",
+    "Key": "ABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890",
+    "SecretKey": "tu-clave-jwt-super-secreta-de-al-menos-32-caracteres",
+    "Issuer": "SuntravelAPI",
+    "Audience": "SuntravelUsers"
+  },
+  "MinioOptions": {
+      "AccessKey": "41976d4c34ab85cf6494f598",
+      "SecretKey": "ab5fece2b29980df31b9859a8b4291fb26b48d",
+      "Bucket": "suntravel",
+      "Endpoint": "suntravel-minio-api.dev.suntravelsonline.com",
+      "Port": 443,
+      "UseSSL": true,
+      "Region": "eu-east-1"
+  },
+  "EmailOptions": {
+    "SmtpHost": "smtp.ionos.com",
+    "SmtpPort": 465,
+    "ImapHost": "imap.ionos.com",
+    "ImapPort": 993,
+    "Username": "faboale020323@gmail.com",
+    "Password": "Familia020323*",
+    "CompanyEmail": "faboale020323@gmail.com"
+  },
+  "OpenPayOptions": {
+    "MerchantId": "meoizopx2kmockllqsjj",
+    "PrivateKey": "sk_86cd271db4e14998a38a8f6bcc00d9c8",
+    "PublicKey": "pk_336dd4ca592842a8a116eb3aab4a040d",
+    "Environment": "sandbox"
+  }
+}
